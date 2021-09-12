@@ -2,7 +2,7 @@ Welcome to the obs-stream-deck wiki!
 
 - [[Setup]]
 - [[How to use]]
-- [[Plugins]]
+- Plugins
   - [[Keyboard]]
   - [[QLC+ / DMX]]
   - [[KNX]]
