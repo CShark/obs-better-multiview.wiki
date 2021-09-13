@@ -1,4 +1,4 @@
-Welcome to the obs-stream-deck wiki!
+Welcome to the obs-better-multiview wiki!
 
 - [[Setup]]
 - [[How to use]]
