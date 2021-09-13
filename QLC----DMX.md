@@ -3,7 +3,7 @@ The QLC+ plugin allows you to control DMX devices in your scenes.
 The QLC+ plugin requires a working instance of QLC+ somewhere on the network. The QLC+ instance has to be started with the `-w` parameter to enable the web interface.
 
 # Global Settings
-Pretty standard stuff, just enter the IP and port where QLC is running. The list of available scenes, functions and widgets is loaded once when the plugin is enabled. To reload the list, disable then re-enable the plugin.
+Pretty standard stuff, just enter the IP and port where QLC is running.
 
 ![QLC+ Config](https://github.com/CShark/obs-stream-deck/blob/master/Assets/QlcConfig.jpg)
 
