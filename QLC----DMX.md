@@ -10,8 +10,8 @@ Pretty standard stuff, just enter the IP and port where QLC is running.
 # Slot Settings
 The plugin supports triggering functions and widgets in QLC+, functions are denoted by the little square boxes while widgets from the virtual console have the two buttons and a slider next to them. The Value next to the function name is the value to which the scene will be set when the slot is activated.
 
-All functions only support two states, `on` and `off` (0 or anything but 0) while widgets support more control depending on the widget type. Buttons behave just as functions do, allowing only two values. Faders allow you to set the whole range of possible values between 0 (off) and 255 (full).
+All functions only support two states, `on` and `off` (0 or anything but 0) while widgets support more control depending on the widget type. Buttons can only be toggled if the value is > 0. For the value 0 nothing will happen. Faders allow you to set the whole range of possible values between 0 (off) and 255 (full).
 
-When a slot is deactivated, all associated scenes and widgets will be set to zero, except when they are used in the next scene.
+It is best to only control scenes and fader widgets in QLC+ due to API constraints.
 
 ![QLC+ Slot config](https://github.com/CShark/obs-stream-deck/blob/master/Assets/QlcSlot.jpg)
