@@ -20,6 +20,17 @@ The stream view looks very similar to the OBS multiview to increase usability. B
 
 The live preview makes use of the virtual webcam OBS introduced to capture the live image using vlc.
 
-Each slot can be configured by right clicking on it. It allows to set a custom title and scene, allowing you to use the same scene in multiple slots. Here you can also assign a group to each slot. Each of the activated plugins can also be configured in the following dialog. On how to use each of the plugins see the documentation on the plugin.
+## Configuration
+You can access the configuration for the current layout using the gear in the top left corner. Here you can configure the number of rows and columns and export or import a preset.
+
+![StreamView](https://github.com/CShark/obs-stream-deck/blob/master/Assets/ProfileConfig.jpg)
+
+## Sets
+You can also create sets to group common actions. Plugins in a set will only be triggered once you enter a slot with a different set than the previous one. This allows you to make live-adjustments and not have them overwritten by the Multiview. The Set-Editor is in the top left corner of the StreamView behind the box-icon.
+
+![StreamView](https://github.com/CShark/obs-stream-deck/blob/master/Assets/SetEditor.jpg)
+
+## Slots
+Each slot can be configured by right clicking on it. It allows to set a custom title and scene, allowing you to use the same scene in multiple slots. Here you can also assign a group to each slot. Each of the activated plugins can also be configured in the following dialog. On how to use each of the plugins see the documentation on the plugin. To clear a slot, open the configuration and click the red cross.
 
 ![Slot Config](https://github.com/CShark/obs-stream-deck/blob/master/Assets/SlotConfig.jpg)
