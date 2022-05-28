@@ -30,6 +30,9 @@ You can also create sets to group common actions. Plugins in a set will only be 
 
 ![StreamView](https://github.com/CShark/obs-stream-deck/blob/master/Assets/SetEditor.jpg)
 
+When assigning a set to a slot, the name of the set will be shown in the bottom of the slot together with the color identification.
+![StreamView](https://github.com/CShark/obs-stream-deck/blob/master/Assets/Slot.jpg)
+
 ## Slots
 Each slot can be configured by right clicking on it. It allows to set a custom title and scene, allowing you to use the same scene in multiple slots. Here you can also assign a group to each slot. Each of the activated plugins can also be configured in the following dialog. On how to use each of the plugins see the documentation on the plugin. To clear a slot, open the configuration and click the red cross.
 
